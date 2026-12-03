@@ -16,8 +16,10 @@ This version of the benchmark compares the performance of:
 
 ### The earth is a sphere not a plane
 
-One issue with the duckspatial benchmark is that it calculates **incorrect** distances.
+~~One issue with the duckspatial benchmark is that it calculates **incorrect** distances.~~
 `{sf}` delegates to `{s2}` for very accurate spherical distance calculations, and pays for that accuracy in speed.
+
+Edit: as of duckspatial v1.4.0 it uses haversine distances 🥳
 
 If you use planar distance from Jakarta to New York, you measure the distance _through_ the earth.
 
