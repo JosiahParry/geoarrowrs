@@ -88,7 +88,8 @@
 </ul>
 <section class="level3"><h3 id="the-earth-is-a-sphere-not-a-plane">The earth is a sphere not a plane<a class="anchor" aria-label="anchor" href="#the-earth-is-a-sphere-not-a-plane"></a>
 </h3>
-<p>One issue with the duckspatial benchmark is that it calculates <strong>incorrect</strong> distances. <a href="https://r-spatial.github.io/sf/" class="external-link">sf</a> delegates to <a href="https://r-spatial.github.io/s2/" class="external-link">s2</a> for very accurate spherical distance calculations, and pays for that accuracy in speed.</p>
+<p><del>One issue with the duckspatial benchmark is that it calculates <strong>incorrect</strong> distances.</del> <a href="https://r-spatial.github.io/sf/" class="external-link">sf</a> delegates to <a href="https://r-spatial.github.io/s2/" class="external-link">s2</a> for very accurate spherical distance calculations, and pays for that accuracy in speed.</p>
+<p>Edit: as of duckspatial v1.4.0 it uses haversine distances 🥳</p>
 <p>If you use planar distance from Jakarta to New York, you measure the distance <em>through</em> the earth.</p>
 <div class="cell">
 <div class="cell-output-display">
